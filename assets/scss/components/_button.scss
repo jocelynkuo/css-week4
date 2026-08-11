@@ -1,0 +1,69 @@
+/* btn */
+.btn-default {
+  /* layout */
+  min-height: 48px;
+  padding: $spacing-s $spacing-l;
+  justify-content: center;
+  align-items: center;
+  /* style */
+  border-radius: $randius-xs;
+  border: 1px solid $neutral-900;
+  background-color: $neutral-900;
+  color: $neutral-0;
+  font-size: 16px;
+}
+
+@media (max-width: 576px) {
+  /* layout */
+
+  .btn-md-default {
+    padding: 8px 16px;
+  }
+}
+
+.btn-base {
+  /* layout */
+  min-height: 48px;
+  padding: $spacing-s, $spacing-l;
+  justify-content: center;
+  align-items: center;
+  /* style */
+  border-radius: $randius-xs;
+  border: 1px solid $neutral-900;
+  background-color: transparent;
+  color: $neutral-900;
+  font-size: 16px;
+}
+
+.icon-btn-transparent {
+  min-width: 40px;
+  min-height: 40px;
+  padding: $spacing-xs, $spacing-xs;
+  justify-content: center;
+  align-items: center;
+  gap: $spacing-xs;
+}
+
+.btn-base-size {
+  border: 1px solid $neutral-300;
+}
+.btn-active {
+  border: 1px solid $neutral-900;
+}
+
+.btn-base-fullwidth {
+  width: 100%;
+}
+
+.btn-base .bi {
+  padding-right: 8px;
+}
+
+.btn-disabled {
+  color: $neutral-900;
+  border: 1px solid $neutral-300;
+  opacity: 0.4;
+  background: $neutral-0;
+}
+
+/* button ends */

@@ -1,0 +1,27 @@
+/* nav */
+.logo a {
+  font-family: Mina;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.88px;
+
+  padding: 8px 12px;
+
+  text-decoration: none;
+  color: var(--neutral-900);
+}
+
+.btn-wrapper i {
+  padding: 12px;
+}
+
+.page-links a {
+  text-decoration: none;
+  height: 100%;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.bi-person {
+  font-size: 24px;
+}

@@ -1,0 +1,39 @@
+/* signle-product */
+
+.row2 {
+  padding-left: -4px;
+  padding-right: -4px;
+}
+
+.img-box {
+  width: calc((100% - 8px) / 2);
+}
+
+@media (max-width: 767px) {
+  .img-box {
+    width: calc(100% - 8px);
+  }
+}
+
+.gap-8 {
+  gap: 8px;
+}
+
+.size-64-square {
+  width: 64px;
+  height: 64px;
+}
+
+.content-suggestion {
+  width: 1280px;
+}
+
+.card-suggestion {
+  width: calc((100% - 72px) / 4);
+}
+
+@media (max-width: 576px) {
+  .card-md-suggestion {
+    width: 300px;
+  }
+}
